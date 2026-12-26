@@ -1,18 +1,29 @@
-# AlpMate
+![AlpMate — Chess analysis and training](docs/images/banner.png)
 
-**Review a game. Replay a mistake. Try a better move.**
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-bfee82?style=flat-square&labelColor=202828)
+![FastAPI](https://img.shields.io/badge/FastAPI-202828?style=flat-square&logo=fastapi&logoColor=bfee82)
+![React](https://img.shields.io/badge/React-202828?style=flat-square&logo=react&logoColor=bfee82)
+![SQLite](https://img.shields.io/badge/SQLite-202828?style=flat-square&logo=sqlite&logoColor=bfee82)
+![Stockfish](https://img.shields.io/badge/Engine-Stockfish-bfee82?style=flat-square&labelColor=202828)
 
-AlpMate is a local chess review and training app built by Alp Cihan Öztürk.
-It imports completed games from Chess.com, analyzes your moves with Stockfish,
-and turns missed opportunities into practice positions. The interface supports
-English and Turkish.
+**Which move would you play if you got a second chance?** AlpMate turns your completed Chess.com games into a personal chess workbook. Stockfish analyzes your moves on your computer. You can then replay a critical position, try a different move and compare it with the engine line.
 
-## What you can do
+[Windows setup](#quick-start-on-windows) · [Scoring](#how-to-read-the-numbers) · [Release notes](docs/v0.9.0.md) · English / Türkçe
 
-- Replay both sides of a game, inspect the evaluation graph and compare your move with the engine line.
-- Track ratings by time control, filter rated Rapid games and compare results across games.
-- Practice up to ten positions per round. Ask for a hint, reveal the engine move or try it yourself.
-- Resume interrupted batch analysis. Completed reviews are cached in SQLite.
+## Game review
+
+In the Opera Game, Black played **9...b5**. The green arrow shows **9...Qc7**, the alternative found at depth 10. Select **Best move** to see the resulting position, then switch back to compare.
+
+![AlpMate reviewing Black’s ninth move in the Opera Game](docs/images/review.png)
+
+## From results to practice
+
+| Find a game | Replay a mistake |
+| --- | --- |
+| [![Performance dashboard](docs/images/dashboard.png)](docs/images/dashboard.png) | [![Practice position with Black to move](docs/images/practice.png)](docs/images/practice.png) |
+| Filter by player, depth or rated Rapid. Select a point on the rating chart to open the game. | Try up to ten positions from the filtered games. Select a piece and its destination, or ask for a hint. |
+
+The dashboard and practice screenshots use illustrative data. Click either image for a larger view.
 
 ## Quick start on Windows
 
@@ -108,3 +119,5 @@ The move average weights every reviewed move equally. The game average gives eve
 
 Chess piece artwork by Cburnett under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 See [third-party notices](frontend/NOTICES.txt) for attribution and dependency licenses.
+
+Built by [Alp Cihan Öztürk](https://github.com/alp-cihan).
