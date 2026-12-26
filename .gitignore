@@ -1,0 +1,42 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated frontend and downloaded dependencies
+node_modules/
+frontend/AlpMate.html
+frontend/dist/
+*.log
+
+# Local engines and game data
+engine/
+*.exe
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.pgn
+!/demo.pgn
+*.json
+!/frontend/package.json
+!/frontend/package-lock.json
+!/frontend/demo.json
+
+# Local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
